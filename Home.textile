@@ -1,4 +1,3 @@
-Welcome to the Angular wiki!
 #
 Topic
 Problem Statement
